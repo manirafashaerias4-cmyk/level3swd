@@ -1,0 +1,44 @@
+start
+i = 2
+while i<=20 then
+
+
+
+start
+ 
+
+input num1
+
+
+input num2
+
+input num3
+
+results =(num1+num2+num3)/3
+
+display results
+  
+end
+
+pract2
+
+start
+
+input mark =23
+if marks>=50
+
+display passed
+else display failed
+end
+
+
+pract3
+
+input num 
+if mun>0 display positive
+elseif num<0 display negative
+else display zero
+
+if  num%2 ==0
+display even
+else display odd

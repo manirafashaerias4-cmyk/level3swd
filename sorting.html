@@ -1,0 +1,29 @@
+<html>
+<body>
+
+<h2>Example of Number of Comparisons</h2>
+<p>We compare numbers and count how many comparisons happen.</p>
+
+<script>
+let numbers = [4, 2, 3];
+let comparisons = 0;
+
+// simple bubble sort
+for(let i=0; i<2; i++){
+    for(let j=0; j<2; j++){
+        comparisons++;  // counting comparison
+        
+        if(numbers[j] > numbers[j+1]){
+            let temp = numbers[j];
+            numbers[j] = numbers[j+1];
+            numbers[j+1] = temp;
+        }
+    }
+}
+
+document.write("Sorted numbers: " + numbers + "<br>");
+document.write("Number of comparisons: " + comparisons);
+</script>
+
+</body>
+</html>
